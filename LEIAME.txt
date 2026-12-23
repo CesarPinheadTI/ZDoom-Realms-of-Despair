@@ -1,0 +1,46 @@
+Cheats como "butcher" ou "casper" podem dar alguns problemas na jogabilidade,
+ja que muitos scripts são acionados ao passar por um ponto ("casper" desativa
+completo ou parcialmente esses scripts) ou ao matar algum monstro ("butcher"
+pode conflitar por matar todos juntos enquanto os scripts são acionados em uma
+certa ordem). Cheats como "satan" ou "nra" são livres... Aqui vão alguns cheats
+próprios do jogo. Abra o console com ' (precisa estar ativado nas configurações
+do jogo) e entre com:
+
+itens:
+
+give CSRPotion1		= Poção pequena de saúde
+give CSRPotion2		= Poção média de saúde
+give CSRPotion3		= Poção grande de saúde
+give CSRManaPotion	= Poção pequena de mana
+give CSRManaPotion2	= Poção média de mana
+give CSRManaPotion3	= Poção grande de mana
+give ArtiPoisonBag
+give CSRArtiBlastRadius = Ganha
+give CSRTorch
+give ArtiBoostArmor = Ganha um Dragonskin Bracers
+give AmuletofProtection
+
+skills:
+
+give MaxHealthSkill	= Aumenta a saúde máxima. Max 8
+give RepSkill2		= Aumenta regeneração da saúde. Max 4
+give Mana1RegSkill2	= Aumenta regeneração da mana azul. Max 3
+give Mana2RegSkill2	= Aumenta regeneração da mana verde. Max 3
+give WandSpeedSkill2	= Aumenta velocidade da Apprentice's Wand. Max 1
+give AccurancySkill2	= Melhora precisão da BFS. Max 1
+give SpeedSkill2	= Aumenta velocidade das magias. Max 1
+
+ingredientes:
+
+give AlcSmallEmptyFlask
+give AlcEmptyFlask
+give AlcFullEmptyFlask
+give AlcPoisonEmptyFlask
+give AlcHerb
+give AlcMushroom
+give AlcBlueCrystal
+give AlcGreenCrystal
+give AlcPoisonMushroom
+give AlcSmallWateredFlask
+give AlcWateredFlask
+give AlcFullWateredFlask
